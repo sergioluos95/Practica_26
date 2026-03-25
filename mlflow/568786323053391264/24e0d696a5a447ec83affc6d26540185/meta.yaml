@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/24e0d696a5a447ec83affc6d26540185/artifacts
+end_time: 1774469820389
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: 24e0d696a5a447ec83affc6d26540185
+run_name: fortunate-calf-643
+run_uuid: 24e0d696a5a447ec83affc6d26540185
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774469818372
+status: 3
+tags: []
+user_id: root

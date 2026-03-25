@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/c5bb66a83fca46928857be3f1d363e1c/artifacts
+end_time: 1774469936836
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: c5bb66a83fca46928857be3f1d363e1c
+run_name: efficient-fawn-300
+run_uuid: c5bb66a83fca46928857be3f1d363e1c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774469925423
+status: 3
+tags: []
+user_id: root

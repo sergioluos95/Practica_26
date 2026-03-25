@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/211247191084872649/24d9acc88890463eae813c8cc37216d0/artifacts
+end_time: 1774470931161
+entry_point_name: ''
+experiment_id: '211247191084872649'
+lifecycle_stage: active
+run_id: 24d9acc88890463eae813c8cc37216d0
+run_name: puzzled-mule-711
+run_uuid: 24d9acc88890463eae813c8cc37216d0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774470925720
+status: 3
+tags: []
+user_id: root
